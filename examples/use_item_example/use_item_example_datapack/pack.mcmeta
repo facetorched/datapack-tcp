@@ -1,0 +1,10 @@
+{
+  "pack": {
+    "description": "Use Item Example for Datapack TCP",
+    "max_format": 107,
+    "min_format": [
+      107,
+      1
+    ]
+  }
+}
